@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080909">
+  <meta name="description" content="MP — Serviços Gerais de Elétrica. Soluções elétricas sem limites.">
+  <title>MP — Soluções elétricas sem limites</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="js/three-scene.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/budget.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="site-progress" id="siteProgress"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="MP início"><span class="brand-mark">MP<span>✦</span></span><span class="brand-sub">SERVIÇOS GERAIS DE ELÉTRICA</span></a>
+    <nav class="desktop-nav"><a href="#servicos">SERVIÇOS</a><a href="#empresa">A MP</a><a href="#contato">CONTATO</a></nav>
+    <button class="nav-cta" data-open-budget>FAZER ORÇAMENTO <span>↗</span></button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+      <canvas id="hero3d" aria-label="Raio tridimensional animado"></canvas>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> ENGENHARIA • ENERGIA • TECNOLOGIA</div>
+        <h1>ENERGIA QUE<br><em>TRANSFORMA.</em></h1>
+        <p class="hero-copy">Soluções elétricas sem limites.<br>Precisão técnica para projetos de todos os tamanhos.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#servicos">NOSSOS SERVIÇOS <span>↘</span></a><button class="button button-ghost" data-open-budget>FAÇA SEU ORÇAMENTO <span>↗</span></button></div>
+        <div class="hero-foot"><span>MP / SERVIÇOS GERAIS DE ELÉTRICA</span><span>01 — 04 <b>SCROLL PARA EXPLORAR ↓</b></span></div>
+      </div>
+      <div class="hero-side-note">POTÊNCIA<br>COM PRECISÃO</div>
+    </section>
+
+    <section class="intro section-pad">
+      <div class="section-kicker">01 / NOSSA ESSÊNCIA</div>
+      <div class="intro-layout">
+        <h2>TECNOLOGIA<br>QUE CONECTA.<br><em>ENERGIA QUE MOVE.</em></h2>
+        <div class="intro-text"><p>A MP reúne conhecimento técnico e visão tecnológica para atender necessidades elétricas residenciais, comerciais e industriais.</p><p>Do planejamento à execução, cada solução começa com atenção aos detalhes e respeito à necessidade de cada cliente.</p><a class="text-link" href="#empresa">CONHEÇA A MP <span>↗</span></a></div>
+      </div>
+      <div class="intro-line"><span>PROJETAR</span><i></i><span>INSTALAR</span><i></i><span>AUTOMATIZAR</span><i></i><span>EVOLUIR</span></div>
+    </section>
+
+    <section class="services section-pad" id="servicos">
+      <div class="section-kicker">02 / O QUE FAZEMOS</div>
+      <div class="section-heading"><div><h2>SOLUÇÕES<br><em>SEM LIMITES.</em></h2></div><p>Uma estrutura completa de serviços elétricos, com soluções pensadas para cada ambiente e desafio.</p></div>
+      <div class="service-grid" id="serviceGrid">
+        <article class="service-card feature-card" data-service="Quadros de distribuição"><div class="service-art art-panel"><div class="panel-box"><div class="panel-top"></div><div class="breakers"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="panel-label">MP / DISTRIBUIÇÃO</div></div><span class="art-orbit"></span></div><div class="service-info"><span class="service-number">01 / DISTRIBUIÇÃO</span><h3>Quadros de distribuição</h3><p>Organização e distribuição elétrica com atenção à segurança e à necessidade da instalação.</p><button class="select-service">SELECIONAR SERVIÇO <span>↗</span></button></div></article>
+        <article class="service-card" data-service="Instalações residenciais"><div class="service-art art-home"><div class="house-shape"><span></span><i></i><b></b></div><div class="light-beam"></div></div><div class="service-info"><span class="service-number">02 / RESIDENCIAL</span><h3>Instalações residenciais</h3><p>Instalações e melhorias elétricas para casas e ambientes residenciais.</p><button class="select-service">SELECIONAR SERVIÇO <span>↗</span></button></div></article>
+        <article class="service-card" data-service="Instalações industriais"><div class="service-art art-industry"><div class="factory"><i></i><i></i><i></i><span></span></div><div class="factory-beam"></div></div><div class="service-info"><span class="service-number">03 / INDUSTRIAL</span><h3>Instalações industriais</h3><p>Infraestrutura e instalações elétricas para ambientes de operação e produção.</p><button class="select-service">SELECIONAR SERVIÇO <span>↗</span></button></div></article>
+        <article class="service-card" data-service="Sistemas solares"><div class="service-art art-solar"><div class="sun-core"></div><div class="solar-panel"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="service-info"><span class="service-number">04 / ENERGIA SOLAR</span><h3>Sistemas solares</h3><p>Soluções com sistemas fotovoltaicos para geração de energia solar.</p><button class="select-service">SELECIONAR SERVIÇO <span>↗</span></button></div></article>
+        <article class="service-card" data-service="Automação elétrica"><div class="service-art art-auto"><div class="auto-ring"></div><div class="auto-node">MP</div><span class="node n1"></span><span class="node n2"></span><span class="node n3"></span></div><div class="service-info"><span class="service-number">05 / AUTOMAÇÃO</span><h3>Automação elétrica</h3><p>Sistemas de controle, sensores e automação para diferentes aplicações.</p><button class="select-service">SELECIONAR SERVIÇO <span>↗</span></button></div></article>
+        <article class="service-card" data-service="Montagem de painéis elétricos"><div class="service-art art-cabinet"><div class="cabinet"><div></div><div></div><div></div><div></div><span></span></div></div><div class="service-info"><span class="service-number">06 / PAINÉIS</span><h3>Montagem de painéis elétricos</h3><p>Montagem de painéis de comando, controle e distribuição conforme o projeto.</p><button class="select-service">SELECIONAR SERVIÇO <span>↗</span></button></div></article>
+        <article class="service-card" data-service="Manutenção elétrica"><div class="service-art art-maintenance"><div class="gear"><span>✳</span></div><div class="pulse-ring"></div></div><div class="service-info"><span class="service-number">07 / MANUTENÇÃO</span><h3>Manutenção elétrica</h3><p>Verificação, manutenção e melhorias em instalações e equipamentos elétricos.</p><button class="select-service">SELECIONAR SERVIÇO <span>↗</span></button></div></article>
+        <article class="service-card" data-service="Iluminação"><div class="service-art art-light"><div class="lamp"></div><div class="lamp-glow"></div><div class="light-floor"></div></div><div class="service-info"><span class="service-number">08 / ILUMINAÇÃO</span><h3>Iluminação</h3><p>Soluções de iluminação para valorizar espaços e atender cada aplicação.</p><button class="select-service">SELECIONAR SERVIÇO <span>↗</span></button></div></article>
+        <article class="service-card" data-service="Projetos elétricos"><div class="service-art art-blueprint"><div class="blueprint"><span>MP</span><i></i><i></i><b></b></div></div><div class="service-info"><span class="service-number">09 / ENGENHARIA</span><h3>Projetos elétricos</h3><p>Planejamento e representação técnica de soluções e instalações elétricas.</p><button class="select-service">SELECIONAR SERVIÇO <span>↗</span></button></div></article>
+        <article class="service-card" data-service="Outros serviços elétricos"><div class="service-art art-custom"><div class="custom-orb">+</div><div class="custom-cross"></div></div><div class="service-info"><span class="service-number">10 / PERSONALIZADO</span><h3>Outros serviços elétricos</h3><p>Tem outra necessidade? Conte para a MP e vamos entender seu projeto.</p><button class="select-service">SELECIONAR SERVIÇO <span>↗</span></button></div></article>
+      </div>
+    </section>
+
+    <section class="manifesto">
+      <div class="manifesto-glow"></div><div class="manifesto-content"><span class="section-kicker">03 / NOSSO COMPROMISSO</span><h2>CADA CONEXÃO<br>COMEÇA COM <em>CONFIANÇA.</em></h2><p>Energia exige responsabilidade. Por isso, cada projeto merece atenção, comunicação clara e uma solução adequada à sua realidade.</p><button class="button button-primary" data-open-budget>VAMOS CONVERSAR <span>↗</span></button></div><div class="manifesto-mark">MP<span>✦</span></div>
+    </section>
+
+    <section class="about section-pad" id="empresa">
+      <div class="section-kicker">04 / QUEM SOMOS</div><div class="about-layout"><div class="about-visual"><div class="about-ring ring-one"></div><div class="about-ring ring-two"></div><div class="about-core">MP<span>✦</span></div><div class="about-caption">ENERGIA + TECNOLOGIA</div></div><div class="about-copy"><h2>CONHECIMENTO<br>TÉCNICO. <em>VISÃO<br>DE FUTURO.</em></h2><p>A MP é formada por um profissional eletrotécnico e seu ajudante, que também atua com programação. Essa união aproxima a experiência prática da elétrica das possibilidades que a tecnologia oferece.</p><p>Nosso objetivo é compreender cada necessidade e buscar soluções com organização, clareza e compromisso.</p><div class="about-points"><span><b>01</b> ATENÇÃO A CADA PROJETO</span><span><b>02</b> SOLUÇÕES SOB MEDIDA</span><span><b>03</b> ELÉTRICA E TECNOLOGIA</span></div></div></div>
+    </section>
+
+    <section class="contact section-pad" id="contato"><div class="contact-panel"><div><span class="section-kicker">05 / PRÓXIMO PASSO</span><h2>SEU PROJETO<br>COMEÇA <em>AQUI.</em></h2><p>Conte o que você precisa. Vamos conversar sobre a melhor solução.</p></div><button class="button button-primary" data-open-budget>FAZER MEU ORÇAMENTO <span>↗</span></button><div class="contact-lightning">ϟ</div></div></section>
+  </main>
+  <footer class="footer"><div class="footer-top"><a class="brand footer-brand" href="#inicio"><span class="brand-mark">MP<span>✦</span></span><span class="brand-sub">SERVIÇOS GERAIS DE ELÉTRICA</span></a><p>Soluções elétricas<br>sem limites.</p><a class="footer-cta" href="#servicos">EXPLORAR SERVIÇOS ↑</a></div><div class="footer-bottom"><span>© <span id="year"></span> MP — TODOS OS DIREITOS RESERVADOS.</span><span>ENERGIA • PRECISÃO • CONFIANÇA</span><a href="#inicio">VOLTAR AO TOPO ↑</a></div></footer>
+
+  <div class="budget-overlay" id="budgetOverlay" aria-hidden="true">
+    <div class="budget-shell">
+      <div class="budget-top"><a class="brand" href="#inicio"><span class="brand-mark">MP<span>✦</span></span><span class="brand-sub">CENTRAL DE ORÇAMENTO</span></a><button id="closeBudget" class="close-budget" aria-label="Fechar orçamento">×</button></div>
+      <div class="budget-progress"><div class="progress-copy"><span id="stepLabel">ETAPA 01 / 06</span><span id="progressPercent">17%</span></div><div class="progress-track"><i id="progressBar"></i></div></div>
+      <div class="budget-content">
+        <div class="budget-heading"><span class="section-kicker">MP / SOLICITAÇÃO</span><h2 id="budgetTitle">VAMOS COMEÇAR<br><em>PELO SERVIÇO.</em></h2><p id="budgetSubtitle">Escolha a solução que melhor representa o que você precisa.</p></div>
+        <div id="budgetStep" class="budget-step"></div>
+        <div class="budget-controls"><button id="budgetBack" class="button button-ghost" disabled>← VOLTAR</button><button id="budgetNext" class="button button-primary">CONTINUAR <span>→</span></button></div>
+        <p class="budget-privacy">Seus dados serão usados apenas para preparar esta solicitação no WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
