@@ -27,3 +27,118 @@
 @media(max-width:800px){.topbar{height:70px;padding:0 6vw}.desktop-nav,.nav-cta{display:none}.menu-toggle{display:block}.hero{min-height:760px;height:100svh;max-height:900px;align-items:flex-end}.hero-content{margin:0 7vw 130px;max-width:600px}.hero h1{font-size:clamp(65px,15vw,105px)}#hero3d{width:100%;height:58%;top:6%;right:-12%;opacity:.9}.hero-side-note{display:none}.hero-foot{top:auto;bottom:-70px;width:86vw}.section-pad{padding:90px 7vw}.intro-layout,.about-layout{grid-template-columns:1fr;gap:35px}.intro h2{font-size:clamp(60px,13vw,90px)}.intro-line{margin-top:60px;gap:10px;font-size:7px}.section-heading{display:block}.section-heading>p{margin-top:25px}.service-grid{grid-template-columns:1fr}.feature-card{grid-column:auto;display:flex;min-height:0}.feature-card .service-art{min-height:250px;height:250px}.service-card{min-height:0}.service-art{height:220px}.service-info{padding:24px}.manifesto{padding:90px 7vw;min-height:560px}.manifesto-mark{right:3%;top:15%;font-size:200px}.about-visual{height:310px;order:2}.about-copy{order:1}.contact{padding:30px 7vw 85px}.contact-panel{display:block;padding:45px 7%;min-height:0}.contact-panel .button{margin-top:20px}.footer{padding:45px 7vw 22px}.footer-top{flex-wrap:wrap;gap:25px}.footer-bottom{flex-wrap:wrap}.budget-shell{padding:22px 6vw 35px}.budget-progress{margin:35px 0}.budget-content{margin:0}.choice-grid{grid-template-columns:1fr}.budget-step{min-height:230px}.review-row{grid-template-columns:100px 1fr}}
 @media(max-width:480px){.hero-content{margin-bottom:120px}.hero h1{font-size:68px;letter-spacing:-1px}.hero-copy{font-size:12px}.hero-actions{flex-direction:column;align-items:stretch;max-width:290px}.button{min-height:50px;justify-content:space-between}.hero-foot{font-size:7px}.hero-foot b{display:none}.intro-line{flex-wrap:wrap}.intro-line i{min-width:20px}.section-heading h2{font-size:65px}.service-info h3{font-size:27px}.manifesto h2{font-size:58px}.about h2{font-size:58px}.contact h2{font-size:60px}.footer-top{align-items:flex-start}.footer-top>p{width:100%;order:3}.footer-cta{font-size:8px}.field-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.budget-heading h2{font-size:58px}.budget-controls{gap:10px}.budget-controls .button{padding:0 13px;gap:8px;font-size:9px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* ABERTURA CINEMATOGRÁFICA MP */
+.cinematic-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 25px;
+  background: #030504;
+  overflow: hidden;
+  animation: mpIntroExit 1s ease 3.5s forwards;
+}
+
+.cinematic-intro::before {
+  content: "";
+  position: absolute;
+  width: 80vw;
+  height: 80vw;
+  border-radius: 50%;
+  background: rgba(255, 210, 26, .13);
+  filter: blur(80px);
+  animation: mpGlow 1.5s infinite alternate;
+}
+
+.intro-brand {
+  z-index: 2;
+  font-size: clamp(90px, 20vw, 150px);
+  font-weight: 900;
+  letter-spacing: -8px;
+  color: white;
+  opacity: 0;
+  animation: mpLogo .9s ease .35s forwards;
+  text-shadow: 0 0 35px rgba(255, 210, 26, .35);
+}
+
+.intro-brand span {
+  color: #ffd21a;
+  font-size: .35em;
+  vertical-align: top;
+}
+
+.intro-bolt {
+  position: absolute;
+  width: 130px;
+  height: 270px;
+  background: linear-gradient(135deg, white, #ffd21a 45%, #9e6500);
+  clip-path: polygon(56% 0, 12% 54%, 43% 54%, 27% 100%, 89% 39%, 57% 39%);
+  filter: drop-shadow(0 0 25px #ffd21a);
+  opacity: 0;
+  animation: mpBolt .8s ease 1.2s forwards;
+}
+
+.intro-scan {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    transparent 49.5%,
+    rgba(255, 210, 26, .5) 50%,
+    transparent 50.5%
+  );
+  transform: translateY(-100%);
+  animation: mpScan 1.2s ease .3s forwards;
+}
+
+.intro-caption {
+  position: absolute;
+  bottom: 13%;
+  color: #c6c6b9;
+  font-size: 9px;
+  letter-spacing: 4px;
+  opacity: 0;
+  animation: mpCaption .7s ease 1.8s forwards;
+}
+
+@keyframes mpLogo {
+  from { opacity: 0; transform: scale(.65); filter: blur(15px); }
+  to { opacity: 1; transform: scale(1); filter: blur(0); }
+}
+
+@keyframes mpBolt {
+  0% { opacity: 0; transform: scale(.3) rotate(-25deg); }
+  50% { opacity: 1; transform: scale(1.15) rotate(5deg); }
+  100% { opacity: .2; transform: scale(.85); }
+}
+
+@keyframes mpGlow {
+  from { transform: scale(.7); opacity: .4; }
+  to { transform: scale(1.2); opacity: 1; }
+}
+
+@keyframes mpScan {
+  to { transform: translateY(100%); }
+}
+
+@keyframes mpCaption {
+  to { opacity: 1; }
+}
+
+@keyframes mpIntroExit {
+  to {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cinematic-intro {
+    animation-duration: .2s;
+    animation-delay: .2s;
+  }
+}
