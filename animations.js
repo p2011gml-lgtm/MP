@@ -8,7 +8,7 @@
     items.forEach(el=>{el.classList.add('reveal');observer.observe(el);});
   } else items.forEach(el=>el.classList.add('visible'));
   if(window.gsap && !reduced){
-    gsap.from('.hero-content > *',{y:24,opacity:0,duration:.9,stagger:.12,ease:'power3.out',delay:.25});
+    gsap.from('.hero-content > *',{y:24,opacity:0,duration:.9,stagger:.12,ease:'power3.out',delay:3.8});
     gsap.to('.hero-glow',{scale:1.25,opacity:.65,duration:3,repeat:-1,yoyo:true,ease:'sine.inOut'});
     gsap.utils.toArray('.service-art').forEach((el,i)=>gsap.to(el,{backgroundPosition:'+=12px +=8px',duration:4+i*.3,repeat:-1,yoyo:true,ease:'sine.inOut'}));
   }
