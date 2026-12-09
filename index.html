@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080a0b">
+  <meta name="description" content="MP Serviços Gerais de Elétrica. Soluções elétricas sem limites. Projetos, instalações, quadros, automação e manutenção.">
+  <title>MP — Soluções elétricas sem limites</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="MP início">
+      <span class="brand-mark"><i></i><i></i><i></i></span>
+      <span><b>MP</b><small>SERVIÇOS ELÉTRICOS</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#servicos">Serviços</a><a href="#laboratorio">Projetos 3D</a><a href="#sobre">A MP</a>
+    </nav>
+    <a class="nav-cta" href="#orcamento">Solicitar orçamento <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu"><span></span><span></span></button>
+  </header>
+  <div class="mobile-menu" id="mobileMenu"><a href="#servicos">Serviços</a><a href="#laboratorio">Projetos 3D</a><a href="#sobre">A MP</a><a href="#orcamento">Orçamento</a></div>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-grid"></div><div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <canvas id="energyCanvas" aria-hidden="true"></canvas>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> ENGENHARIA • INSTALAÇÕES • AUTOMAÇÃO</div>
+        <h1>ENERGIA QUE<br><em>MOVE</em> O SEU<br>FUTURO<span class="yellow-dot">.</span></h1>
+        <p>Soluções elétricas sem limites.</p>
+        <div class="hero-actions"><a class="button button-yellow" href="#servicos">Explorar serviços <span>↘</span></a><a class="button button-ghost" href="#orcamento">Fazer orçamento <span>↗</span></a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="energy-ring ring-a"></div><div class="energy-ring ring-b"></div>
+        <svg class="hero-bolt" viewBox="0 0 340 520" role="img"><defs><linearGradient id="boltGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8b8"/><stop offset=".32" stop-color="#ffd928"/><stop offset=".72" stop-color="#f4a900"/><stop offset="1" stop-color="#8d4d00"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><path class="bolt-shadow" d="M205 12 52 286h103l-25 222 160-302H184z"/><path class="bolt-shape" filter="url(#glow)" d="M205 12 52 286h103l-25 222 160-302H184z"/></svg>
+        <div class="hero-coordinate">MP / 001<br><span>POWERING POSSIBILITIES</span></div>
+      </div>
+      <div class="hero-bottom"><span>DESLIZE PARA EXPLORAR</span><span class="scroll-line"></span><span>BAHIA • BRASIL</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Especialidades"><div class="ticker-track"><span>INSTALAÇÕES ELÉTRICAS</span><b>✳</b><span>AUTOMAÇÃO</span><b>✳</b><span>QUADROS ELÉTRICOS</span><b>✳</b><span>ENERGIA SOLAR</span><b>✳</b><span>MANUTENÇÃO</span><b>✳</b><span>INSTALAÇÕES ELÉTRICAS</span><b>✳</b><span>AUTOMAÇÃO</span><b>✳</b><span>QUADROS ELÉTRICOS</span><b>✳</b></div></section>
+
+    <section class="section services-section" id="servicos">
+      <div class="section-head"><div><div class="eyebrow"><span>01</span> / O QUE FAZEMOS</div><h2>ENERGIA EM<br><em>CADA DETALHE.</em></h2></div><p>Da concepção à execução, soluções elétricas pensadas para entregar eficiência, organização e confiança.</p></div>
+      <div class="services-grid" id="servicesGrid">
+        <article class="service-card featured" data-service="Quadros de distribuição"><div class="service-number">01</div><div class="service-visual visual-panel"><div class="mini-cabinet"><span></span><span></span><span></span><span></span><span></span><span></span></div><i class="visual-spark">✳</i></div><h3>Quadros de<br>distribuição</h3><p>Organização e proteção para instalações elétricas.</p><button class="text-link choose-service">Selecionar serviço <b>↗</b></button></article>
+        <article class="service-card" data-service="Instalações residenciais"><div class="service-number">02</div><div class="service-visual visual-house"><div class="house-outline">⌂</div><div class="house-light"></div></div><h3>Instalações<br>residenciais</h3><p>Conforto e segurança em cada ambiente.</p><button class="text-link choose-service">Selecionar serviço <b>↗</b></button></article>
+        <article class="service-card" data-service="Instalações industriais"><div class="service-number">03</div><div class="service-visual visual-factory"><div class="factory-shape"><i></i><i></i><i></i></div></div><h3>Instalações<br>industriais</h3><p>Infraestrutura elétrica para operações exigentes.</p><button class="text-link choose-service">Selecionar serviço <b>↗</b></button></article>
+        <article class="service-card" data-service="Sistemas solares"><div class="service-number">04</div><div class="service-visual visual-solar"><div class="solar-sun"></div><div class="solar-grid"></div></div><h3>Sistemas<br>solares</h3><p>Energia inteligente com soluções fotovoltaicas.</p><button class="text-link choose-service">Selecionar serviço <b>↗</b></button></article>
+        <article class="service-card" data-service="Automação elétrica"><div class="service-number">05</div><div class="service-visual visual-auto"><div class="chip">MP<span>⌁</span></div><i class="circuit c1"></i><i class="circuit c2"></i></div><h3>Automação<br>elétrica</h3><p>Controle e tecnologia trabalhando juntos.</p><button class="text-link choose-service">Selecionar serviço <b>↗</b></button></article>
+        <article class="service-card" data-service="Montagem de painéis elétricos"><div class="service-number">06</div><div class="service-visual visual-rack"><div class="rack"><i></i><i></i><i></i><i></i></div></div><h3>Montagem de<br>painéis elétricos</h3><p>Montagem técnica com atenção aos detalhes.</p><button class="text-link choose-service">Selecionar serviço <b>↗</b></button></article>
+        <article class="service-card" data-service="Manutenção elétrica"><div class="service-number">07</div><div class="service-visual visual-maint"><div class="gear">⚙</div><span class="maint-bolt">ϟ</span></div><h3>Manutenção<br>elétrica</h3><p>Cuidados para manter tudo funcionando.</p><button class="text-link choose-service">Selecionar serviço <b>↗</b></button></article>
+        <article class="service-card" data-service="Iluminação"><div class="service-number">08</div><div class="service-visual visual-light"><div class="lamp">◉</div><div class="light-cone"></div></div><h3>Iluminação</h3><p>Projetos de luz para valorizar espaços.</p><button class="text-link choose-service">Selecionar serviço <b>↗</b></button></article>
+        <article class="service-card" data-service="Projetos elétricos"><div class="service-number">09</div><div class="service-visual visual-blueprint"><div class="blueprint">⌗<span>↗</span><i></i></div></div><h3>Projetos<br>elétricos</h3><p>Planejamento e soluções sob medida.</p><button class="text-link choose-service">Selecionar serviço <b>↗</b></button></article>
+        <article class="service-card" data-service="Outros serviços elétricos"><div class="service-number">10</div><div class="service-visual visual-more"><div>MP<span>+</span></div></div><h3>Outros serviços<br>elétricos</h3><p>Conte o que você precisa. Vamos conversar.</p><button class="text-link choose-service">Selecionar serviço <b>↗</b></button></article>
+      </div>
+    </section>
+
+    <section class="lab-section" id="laboratorio">
+      <div class="lab-intro"><div class="eyebrow"><span>02</span> / EXPERIÊNCIA INTERATIVA</div><h2>VEJA A ENERGIA<br><em>EM AÇÃO.</em></h2><p>Explore um quadro elétrico demonstrativo em 3D. Acione os disjuntores, observe os indicadores e conheça os componentes.</p><div class="lab-hint"><span class="hint-icon">↗</span><span>ARRASTE PARA GIRAR<br><b>CLIQUE NOS DISJUNTORES</b></span></div><div class="lab-status"><i></i><span id="labStatus">AMBIENTE DE DEMONSTRAÇÃO ATIVO</span></div></div>
+      <div class="lab-stage"><div class="stage-top"><span>MP / INTERACTIVE PANEL</span><span>3D • LIVE DEMO</span></div><div id="panel3d" class="panel-canvas"><div class="canvas-loading" id="canvasLoading"><span class="loader"></span> PREPARANDO AMBIENTE 3D</div></div><div class="stage-bottom"><span>QDG — MODELO DEMONSTRATIVO</span><span>01 — 04</span></div><div class="stage-glow"></div></div>
+      <div class="lab-controls"><div class="control-head"><span>CONTROLE DO QUADRO</span><span class="live-pill"><i></i> SIMULAÇÃO</span></div><div class="breaker-controls" id="breakerControls"><button class="breaker-btn active" data-breaker="0"><span class="breaker-led"></span><span>CIRCUITO 01</span><b>ON</b></button><button class="breaker-btn active" data-breaker="1"><span class="breaker-led"></span><span>CIRCUITO 02</span><b>ON</b></button><button class="breaker-btn active" data-breaker="2"><span class="breaker-led"></span><span>CIRCUITO 03</span><b>ON</b></button><button class="breaker-btn active" data-breaker="3"><span class="breaker-led"></span><span>CIRCUITO 04</span><b>ON</b></button></div><p class="simulation-note">Demonstração visual: os comandos não controlam instalações reais.</p></div>
+    </section>
+
+    <section class="projects-section section">
+      <div class="section-head"><div><div class="eyebrow"><span>03</span> / PROJETOS</div><h2>PROJETOS QUE<br><em>GANHAM FORMA.</em></h2></div><p>Alguns modelos e estudos de quadros elétricos. Cada projeto é pensado de acordo com a necessidade da instalação.</p></div>
+      <div class="project-gallery">
+        <button class="project-tile project-large" data-title="QDG — Quadro geral de distribuição"><img src="assets/projetos/quadro-distribuicao-qdg.png" alt="Projeto 3D de quadro geral de distribuição"><span class="project-caption"><small>PROJETO 3D / 01</small><b>QDG — Quadro geral</b><i>↗</i></span></button>
+        <button class="project-tile" data-title="Quadro de comando — Bomba da piscina"><img src="assets/projetos/quadro-bomba-piscina.png" alt="Projeto 3D de quadro de bomba de piscina"><span class="project-caption"><small>PROJETO 3D / 02</small><b>Comando de bomba</b><i>↗</i></span></button>
+        <button class="project-tile" data-title="QDG — Casa média"><img src="assets/projetos/quadro-casa-media.png" alt="Projeto 3D de quadro de distribuição residencial"><span class="project-caption"><small>PROJETO 3D / 03</small><b>QDG — Residencial</b><i>↗</i></span></button>
+        <button class="project-tile" data-title="QTA — Cargas essenciais"><img src="assets/projetos/quadro-transferencia-qta.png" alt="Projeto 3D de quadro de transferência automática"><span class="project-caption"><small>PROJETO 3D / 04</small><b>QTA — Cargas essenciais</b><i>↗</i></span></button>
+      </div>
+    </section>
+
+    <section class="manifesto" id="sobre"><div class="manifesto-mark">MP<span>ϟ</span></div><div class="manifesto-copy"><div class="eyebrow"><span>04</span> / QUEM SOMOS</div><h2>TECNOLOGIA,<br>PRECISÃO E<br><em>COMPROMISSO.</em></h2><p>A MP reúne conhecimento técnico e dedicação para desenvolver soluções elétricas com atenção à segurança, à organização e às necessidades de cada projeto.</p><a href="#orcamento" class="button button-yellow">Vamos conversar <span>↗</span></a></div><div class="manifesto-side">SOLUÇÕES<br>ELÉTRICAS<br><b>SEM LIMITES.</b></div></section>
+
+    <section class="quote-section" id="orcamento">
+      <div class="quote-bg-grid"></div><div class="quote-wrap"><div class="quote-intro"><div class="eyebrow"><span>05</span> / PRÓXIMO PASSO</div><h2>SEU PROJETO<br>COMEÇA COM<br><em>UMA CONVERSA.</em></h2><p>Conte um pouco sobre o que você precisa. Vamos receber sua solicitação diretamente pelo WhatsApp.</p><div class="quote-contact"><span class="contact-icon">↗</span><div><small>FALE DIRETAMENTE COM A MP</small><b>WhatsApp • Solicitação de orçamento</b></div></div></div>
+        <div class="quote-card"><div class="quote-progress"><span id="stepLabel">ETAPA 01 / 04</span><div><i id="progressFill"></i></div></div>
+          <form id="quoteForm" novalidate>
+            <div class="form-step active" data-step="0"><div class="step-kicker">VAMOS COMEÇAR</div><h3>Qual serviço você precisa?</h3><p>Escolha uma opção para direcionar seu atendimento.</p><div class="service-options" id="quoteServiceOptions">
+              <button type="button" class="service-option" data-value="Quadros de distribuição">Quadros de distribuição <span>↗</span></button><button type="button" class="service-option" data-value="Instalações residenciais">Instalações residenciais <span>↗</span></button><button type="button" class="service-option" data-value="Instalações industriais">Instalações industriais <span>↗</span></button><button type="button" class="service-option" data-value="Sistemas solares">Sistemas solares <span>↗</span></button><button type="button" class="service-option" data-value="Automação elétrica">Automação elétrica <span>↗</span></button><button type="button" class="service-option" data-value="Montagem de painéis elétricos">Montagem de painéis elétricos <span>↗</span></button><button type="button" class="service-option" data-value="Manutenção elétrica">Manutenção elétrica <span>↗</span></button><button type="button" class="service-option" data-value="Iluminação">Iluminação <span>↗</span></button><button type="button" class="service-option" data-value="Projetos elétricos">Projetos elétricos <span>↗</span></button><button type="button" class="service-option" data-value="Outros serviços elétricos">Outro serviço <span>↗</span></button>
+            </div><div class="form-error" id="serviceError"></div><div class="form-actions"><span></span><button type="button" class="button button-yellow next-step">Continuar <b>→</b></button></div></div>
+            <div class="form-step" data-step="1"><div class="step-kicker">SEUS DADOS</div><h3>Como podemos chamar você?</h3><p>Precisamos de um contato para retornar sua solicitação.</p><label>Nome completo<input name="name" autocomplete="name" placeholder="Seu nome" required></label><label>Telefone / WhatsApp<input name="phone" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000" required></label><div class="form-error"></div><div class="form-actions"><button type="button" class="back-step">← Voltar</button><button type="button" class="button button-yellow next-step">Continuar <b>→</b></button></div></div>
+            <div class="form-step" data-step="2"><div class="step-kicker">LOCALIZAÇÃO E DETALHES</div><h3>Onde será o serviço?</h3><p>Essas informações ajudam a entender melhor sua necessidade.</p><label>Cidade e estado<input name="city" placeholder="Ex.: Morro do Chapéu - BA" required></label><label>Bairro / região<input name="neighborhood" placeholder="Seu bairro ou região"></label><label>Conte um pouco sobre o serviço<textarea name="details" rows="3" placeholder="Descreva o que precisa, dimensões ou detalhes importantes..." required></textarea></label><div class="form-error"></div><div class="form-actions"><button type="button" class="back-step">← Voltar</button><button type="button" class="button button-yellow next-step">Revisar pedido <b>→</b></button></div></div>
+            <div class="form-step" data-step="3"><div class="step-kicker">CONFIRME SUA SOLICITAÇÃO</div><h3>Está tudo certo?</h3><p>Confira os dados antes de abrir o WhatsApp.</p><div class="review-box" id="reviewBox"></div><div class="form-error"></div><div class="form-actions"><button type="button" class="back-step">← Voltar</button><button type="submit" class="button button-yellow">Enviar pelo WhatsApp <b>↗</b></button></div></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand" href="#inicio"><span class="brand-mark"><i></i><i></i><i></i></span><span><b>MP</b><small>SERVIÇOS GERAIS DE ELÉTRICA</small></span></a><p>Soluções elétricas sem limites.</p><div class="footer-links"><a href="#servicos">Serviços</a><a href="#laboratorio">Projetos 3D</a><a href="#sobre">A MP</a><a href="#orcamento">Orçamento</a></div><div class="footer-bottom"><span>© <span id="year"></span> MP — Todos os direitos reservados.</span><span>FEITO COM ENERGIA <b>ϟ</b></span></div></footer>
+
+  <div class="project-modal" id="projectModal" aria-hidden="true"><button class="modal-close" id="modalClose" aria-label="Fechar">×</button><div class="modal-content"><img id="modalImage" src="" alt=""><div id="modalTitle"></div></div></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
