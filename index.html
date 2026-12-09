@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MP | Serviços Gerais de Elétrica</title>
+<meta name="description" content="MP, Serviços Gerais de Elétrica. Soluções elétricas sem limites. Quadros, instalações, solar, automação e mais. Peça seu orçamento pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<svg id="fb" viewBox="0 0 100 160" aria-hidden="true"><path d="M58 4 12 88h30l-12 68 58-92H55z" fill="#ffd60a"/></svg>
+
+<header><a class="logo" href="#inicio">MP</a><nav><a href="#servicos">Serviços</a><a href="#empresa">Empresa</a><button class="mini" data-budget>Orçamento</button></nav></header>
+
+<main>
+<section class="hero" id="inicio" data-mode="bolt">
+ <button class="skip" id="skip">Pular animação</button>
+ <div class="hero-c">
+  <h1 class="rv" style="--d:3.4s">MP</h1>
+  <p class="sub rv" style="--d:3.9s">Serviços Gerais de Elétrica</p>
+  <p class="tag rv" style="--d:4.4s">Soluções elétricas sem limites.</p>
+  <div class="cta rv" style="--d:5s"><a class="btn" href="#servicos">Nossos serviços</a><button class="btn alt" data-budget>Faça seu orçamento</button></div>
+ </div>
+</section>
+
+<section class="svc" id="servicos" data-mode="svc">
+ <div class="svc-l">
+  <h2>Escolha o serviço</h2>
+  <div class="chips" id="chips" role="tablist"></div>
+ </div>
+ <div class="svc-r">
+  <h3 id="sn"></h3><p id="sd"></p>
+  <button class="btn" id="sel">Selecionar serviço</button>
+  <span class="drag">Arraste ou mova o mouse sobre o modelo</span>
+ </div>
+</section>
+
+<section class="about" id="empresa" data-mode="bolt2">
+ <div class="about-c">
+  <h2>Conhecimento técnico e tecnologia no mesmo quadro.</h2>
+  <p>A MP é formada por um profissional eletrotécnico e seu ajudante, que também trabalha com programação. De um lado, a técnica de quem monta, ajusta e repara instalações. Do outro, a lógica de quem entende de sistemas e automação.</p>
+  <p>O resultado é um atendimento que une segurança, atenção aos detalhes e soluções modernas para casa, comércio e indústria.</p>
+ </div>
+</section>
+</main>
+
+<footer data-mode="bolt3">
+ <div class="f-c"><strong class="logo">MP</strong><p>Soluções elétricas sem limites.</p>
+ <div class="cta"><a class="btn alt" href="#servicos">Serviços</a><button class="btn" data-budget>Faça seu orçamento</button></div>
+ <p class="small"><a id="wal" href="#" target="_blank" rel="noopener">WhatsApp +55 74 8125-5678</a></p>
+ <p class="small">&copy; <span id="yr"></span> MP Serviços Gerais de Elétrica. Todos os direitos reservados.</p></div>
+</footer>
+
+<div class="modal" id="bm" hidden role="dialog" aria-modal="true" aria-label="Solicitação de orçamento">
+ <div class="panel">
+  <button class="x" id="bx" aria-label="Fechar">&times;</button>
+  <div class="prog"><i id="pg"></i></div>
+  <p class="st" id="st"></p>
+  <div id="bb"></div>
+  <div class="nav"><button class="btn alt" id="bk">Voltar</button><button class="btn" id="nx">Continuar</button></div>
+ </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/budget.js"></script>
+<script src="js/three-scene.js"></script>
+</body>
+</html>
