@@ -142,3 +142,85 @@
     animation-delay: .2s;
   }
 }
+
+
+/* CARTÕES HORIZONTAIS — MP */
+
+.service-grid {
+  display: flex !important;
+  flex-direction: column;
+  gap: 22px !important;
+}
+
+.service-card,
+.feature-card {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, .85fr) !important;
+  align-items: stretch;
+  min-height: 290px !important;
+  width: 100%;
+}
+
+.service-info {
+  padding: 34px 38px !important;
+  align-self: center;
+}
+
+.service-info h3 {
+  font-size: clamp(27px, 3vw, 38px);
+}
+
+.service-art,
+.feature-card .service-art {
+  position: relative;
+  height: auto !important;
+  min-height: 290px !important;
+}
+
+/* SETAS DOS PROJETOS */
+
+.project-arrows {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  z-index: 5;
+  display: flex;
+  gap: 9px;
+}
+
+.project-arrows a {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 210, 26, .95);
+  color: #10110d;
+  border: 1px solid rgba(255, 255, 255, .35);
+  font-size: 19px;
+  transition: .25s ease;
+}
+
+.project-arrows a:hover {
+  background: #fff;
+  transform: translateY(-4px);
+  box-shadow: 0 0 18px rgba(255, 210, 26, .4);
+}
+
+/* CELULAR */
+
+@media (max-width: 800px) {
+  .service-card,
+  .feature-card {
+    grid-template-columns: 1fr !important;
+  }
+
+  .service-info {
+    padding: 25px !important;
+  }
+
+  .service-art,
+  .feature-card .service-art {
+    height: 230px !important;
+    min-height: 230px !important;
+  }
+}
