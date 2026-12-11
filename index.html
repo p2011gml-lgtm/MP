@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050505">
+  <title>MP | Soluções Elétricas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="intro" id="intro" aria-label="Abertura cinematográfica MP">
+    <canvas id="fx"></canvas>
+    <div class="atmosphere"></div>
+    <div class="impact-glow" id="impactGlow"></div>
+    <div class="floor">
+      <div class="crack crack-a"></div><div class="crack crack-b"></div>
+      <div class="crack crack-c"></div><div class="crack crack-d"></div>
+      <div class="crack crack-e"></div><div class="crack crack-f"></div>
+      <div class="floor-core"></div>
+    </div>
+    <div class="shockwave" id="shockwave"></div>
+    <div class="logo-emerge" id="logo">
+      <div class="logo-mark"><span>M</span><span>P</span></div>
+      <div class="logo-line"></div>
+      <div class="logo-caption">SOLUÇÕES ELÉTRICAS</div>
+    </div>
+    <div class="intro-tag">ENERGIA <i>•</i> PRECISÃO <i>•</i> TECNOLOGIA</div>
+    <button class="skip" id="skip">PULAR ABERTURA <span>↗</span></button>
+    <div class="intro-hint" id="hint">PREPARE-SE</div>
+  </div>
+
+  <header class="site-header">
+    <a class="mini-logo" href="#"><b>MP</b><span> SOLUÇÕES ELÉTRICAS</span></a>
+    <a class="header-cta" href="#orcamento">Selecionar orçamento <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">MP — SOLUÇÕES ELÉTRICAS</p>
+        <h1>Energia que<br><em>transforma.</em></h1>
+        <p class="hero-sub">Soluções elétricas com tecnologia, precisão e compromisso em cada detalhe.</p>
+        <a class="gold-button" href="#orcamento">Selecionar orçamento <span>↗</span></a>
+      </div>
+      <div class="hero-orb" aria-hidden="true"><div class="orb-ring"></div><div class="orb-core"></div><div class="orb-cross"></div></div>
+      <div class="hero-bottom"><span>01 / SOLUÇÕES</span><span>DESLIZE PARA EXPLORAR ↓</span></div>
+    </section>
+
+    <section class="services section">
+      <div class="section-heading"><p class="eyebrow">O QUE FAZEMOS</p><h2>Soluções para cada<br><em>necessidade.</em></h2></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-number">01</div><div><h3>Instalações elétricas</h3><p>Instalações, adequações e melhorias para ambientes residenciais e comerciais.</p></div><div class="service-symbol">⌁</div></article>
+        <article class="service-card"><div class="service-number">02</div><div><h3>Quadros de distribuição</h3><p>Montagem e organização de quadros monofásicos, bifásicos e trifásicos.</p></div><div class="service-symbol">▤</div></article>
+        <article class="service-card"><div class="service-number">03</div><div><h3>Sistemas solares</h3><p>Soluções de energia solar para diferentes necessidades e projetos.</p></div><div class="service-symbol">☼</div></article>
+        <article class="service-card"><div class="service-number">04</div><div><h3>Automação e bombas</h3><p>Automação elétrica, sistemas de bombeamento e soluções especiais.</p></div><div class="service-symbol">⏣</div></article>
+      </div>
+    </section>
+
+    <section class="quote-section" id="orcamento">
+      <div class="quote-panel">
+        <p class="eyebrow">VAMOS CONVERSAR</p>
+        <h2>Qual serviço<br><em>você precisa?</em></h2>
+        <p>Escolha uma categoria e conte um pouco sobre o que precisa. Seu pedido será direcionado ao atendimento correto pelo WhatsApp.</p>
+        <form id="quoteForm">
+          <label for="kind">Tipo de serviço</label>
+          <select id="kind" required>
+            <option value="">Selecione uma categoria</option>
+            <option value="simple">Serviço simples</option>
+            <option value="large">Projeto ou serviço de maior porte</option>
+          </select>
+          <label for="service">Serviço desejado</label>
+          <input id="service" required placeholder="Ex.: instalar tomada, trocar disjuntor...">
+          <label for="details">Detalhes (opcional)</label>
+          <textarea id="details" rows="3" placeholder="Descreva o que precisa..."></textarea>
+          <button class="gold-button submit" type="submit">Enviar orçamento <span>↗</span></button>
+          <small id="formNote">Ao continuar, o WhatsApp será aberto com sua solicitação preenchida.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><span class="footer-logo">MP</span><span>SOLUÇÕES ELÉTRICAS</span><span>ENERGIA • PRECISÃO • TECNOLOGIA</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
