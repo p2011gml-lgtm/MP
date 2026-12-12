@@ -13,10 +13,87 @@
     <div class="atmosphere"></div>
     <div class="impact-glow" id="impactGlow"></div>
     <div class="floor">
-      <div class="crack crack-a"></div><div class="crack crack-b"></div>
-      <div class="crack crack-c"></div><div class="crack crack-d"></div>
-      <div class="crack crack-e"></div><div class="crack crack-f"></div>
-      <div class="floor-core"></div>
+  <svg class="crater" viewBox="0 0 1000 700"
+       preserveAspectRatio="xMidYMid slice">
+
+    <defs>
+      <radialGradient id="craterLight">
+        <stop offset="0%" stop-color="#fffde2"/>
+        <stop offset="18%" stop-color="#ffc34c"/>
+        <stop offset="55%" stop-color="#a65c12"/>
+        <stop offset="100%" stop-color="#080604"/>
+      </radialGradient>
+
+      <linearGradient id="craterWall" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#100d08"/>
+        <stop offset="35%" stop-color="#5c3b16"/>
+        <stop offset="52%" stop-color="#f2bd52"/>
+        <stop offset="70%" stop-color="#38220c"/>
+        <stop offset="100%" stop-color="#050403"/>
+      </linearGradient>
+
+      <linearGradient id="craterEdge" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#fff0b0"/>
+        <stop offset="35%" stop-color="#bd8734"/>
+        <stop offset="100%" stop-color="#17110a"/>
+      </linearGradient>
+
+      <filter id="craterGlow">
+        <feGaussianBlur stdDeviation="9"/>
+      </filter>
+    </defs>
+
+    <!-- Luz no interior -->
+    <ellipse class="crater-light" cx="500" cy="350"
+             rx="230" ry="175" fill="url(#craterLight)"
+             filter="url(#craterGlow)"/>
+
+    <!-- Fissuras que se espalham pelo piso -->
+    <g class="surface-cracks">
+      <path d="M500 350 L420 300 L385 250 L320 220 L285 165 L245 135"/>
+      <path d="M500 350 L570 295 L625 260 L680 205 L750 180 L810 125"/>
+      <path d="M500 350 L390 365 L315 345 L245 375 L170 360 L95 390"/>
+      <path d="M500 350 L610 370 L690 345 L770 365 L850 330 L940 345"/>
+      <path d="M500 350 L430 430 L390 485 L315 515 L270 580"/>
+      <path d="M500 350 L575 430 L625 490 L700 525 L760 600"/>
+    </g>
+
+    <!-- Profundidade escura da cratera -->
+    <path class="crater-hole"
+      d="M500 205
+         L555 235 L575 285 L625 305
+         L610 355 L665 390 L625 455
+         L575 480 L545 550 L480 535
+         L425 565 L385 510 L340 480
+         L365 420 L325 380 L375 335
+         L390 285 L445 265 Z"/>
+
+    <!-- Paredes internas verticais -->
+    <path class="crater-walls"
+      d="M500 205 L555 235 L575 285 L625 305
+         L610 355 L665 390 L625 455
+         L575 480 L545 550 L480 535
+         L425 565 L385 510 L340 480
+         L365 420 L325 380 L375 335
+         L390 285 L445 265 Z"
+      fill="url(#craterWall)"/>
+
+    <!-- Bordas quebradas e iluminadas -->
+    <path class="crater-rim"
+      d="M500 205 L555 235 L575 285 L625 305
+         L610 355 L665 390 L625 455
+         L575 480 L545 550 L480 535
+         L425 565 L385 510 L340 480
+         L365 420 L325 380 L375 335
+         L390 285 L445 265 Z"/>
+
+    <!-- Fundo escuro -->
+    <ellipse class="crater-center" cx="500" cy="390"
+             rx="105" ry="145" fill="#020202"/>
+  </svg>
+
+  <div class="floor-core"></div>
+    
     </div>
     <div class="shockwave" id="shockwave"></div>
     <div class="logo-emerge" id="logo">
