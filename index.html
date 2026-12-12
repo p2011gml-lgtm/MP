@@ -13,84 +13,98 @@
     <div class="atmosphere"></div>
     <div class="impact-glow" id="impactGlow"></div>
     <div class="floor">
-  <svg class="crater" viewBox="0 0 1000 700"
-       preserveAspectRatio="xMidYMid slice">
+  
+<svg class="crater" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="fissureWall" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#080706"/>
+      <stop offset="35%" stop-color="#21170d"/>
+      <stop offset="65%" stop-color="#704314"/>
+      <stop offset="100%" stop-color="#080604"/>
+    </linearGradient>
+    <linearGradient id="goldInside" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffbd45"/>
+      <stop offset="50%" stop-color="#fff0a0"/>
+      <stop offset="100%" stop-color="#e07812"/>
+    </linearGradient>
+    <filter id="deepGlow">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
 
-    <defs>
-      <radialGradient id="craterLight">
-        <stop offset="0%" stop-color="#fffde2"/>
-        <stop offset="18%" stop-color="#ffc34c"/>
-        <stop offset="55%" stop-color="#a65c12"/>
-        <stop offset="100%" stop-color="#080604"/>
-      </radialGradient>
+  <!-- ILUMINAÇÃO DENTRO DAS FENDAS -->
+  <g class="fissure-glow" fill="none" stroke="#ffad27"
+     stroke-linecap="round" filter="url(#deepGlow)">
+    <path d="M500 -20 L475 100 L530 190 L465 285 L525 385 L470 490 L520 590 L470 730" stroke-width="38"/>
+    <path d="M480 285 L365 320 L270 275 L170 290 L70 245 L-30 255" stroke-width="23"/>
+    <path d="M520 385 L630 345 L720 365 L820 315 L920 330 L1030 285" stroke-width="23"/>
+    <path d="M475 100 L370 65 L300 5" stroke-width="17"/>
+    <path d="M530 190 L650 150 L730 80" stroke-width="17"/>
+    <path d="M470 490 L350 535 L250 510 L150 570 L50 550" stroke-width="22"/>
+    <path d="M520 590 L640 550 L740 590 L850 550 L1020 600" stroke-width="22"/>
+  </g>
 
-      <linearGradient id="craterWall" x1="0" y1="0" x2="1" y2="0">
-        <stop offset="0%" stop-color="#100d08"/>
-        <stop offset="35%" stop-color="#5c3b16"/>
-        <stop offset="52%" stop-color="#f2bd52"/>
-        <stop offset="70%" stop-color="#38220c"/>
-        <stop offset="100%" stop-color="#050403"/>
-      </linearGradient>
+  <!-- FENDA PRINCIPAL: ABERTURA IRREGULAR E PROFUNDA -->
+  <path class="main-fissure"
+    d="M470 -20
+       L510 65 L485 115 L545 180
+       L500 230 L555 285 L505 340
+       L570 405 L520 465 L560 525
+       L510 590 L545 700
+       L430 700 L450 620 L400 555
+       L445 490 L390 425 L445 365
+       L385 305 L445 245 L410 185
+       L455 125 L430 65 Z"
+    fill="#030303"/>
 
-      <linearGradient id="craterEdge" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%" stop-color="#fff0b0"/>
-        <stop offset="35%" stop-color="#bd8734"/>
-        <stop offset="100%" stop-color="#17110a"/>
-      </linearGradient>
+  <!-- PAREDES INTERNAS DA FENDA -->
+  <path class="fissure-side"
+    d="M470 -20 L510 65 L485 115 L545 180
+       L500 230 L555 285 L505 340
+       L570 405 L520 465 L560 525
+       L510 590 L545 700
+       L500 700 L465 590 L505 525
+       L465 465 L510 405 L450 340
+       L490 285 L430 230 L465 180
+       L430 125 L455 65 Z"
+    fill="url(#fissureWall)"/>
 
-      <filter id="craterGlow">
-        <feGaussianBlur stdDeviation="9"/>
-      </filter>
-    </defs>
+  <!-- RAMIFICAÇÕES ESQUERDAS -->
+  <g class="deep-branches">
+    <path d="M450 365 L350 330 L280 280 L190 295 L110 250 L-20 260"/>
+    <path d="M445 490 L350 535 L250 510 L150 570 L-20 550"/>
+    <path d="M465 180 L365 145 L300 90 L245 35"/>
+    <path d="M390 425 L300 405 L240 440 L175 420"/>
+  </g>
 
-    <!-- Luz no interior -->
-    <ellipse class="crater-light" cx="500" cy="350"
-             rx="230" ry="175" fill="url(#craterLight)"
-             filter="url(#craterGlow)"/>
+  <!-- RAMIFICAÇÕES DIREITAS -->
+  <g class="deep-branches">
+    <path d="M520 405 L630 345 L720 365 L820 315 L930 330 L1020 285"/>
+    <path d="M520 525 L640 550 L740 590 L850 550 L1020 600"/>
+    <path d="M545 180 L650 150 L730 80 L790 25"/>
+    <path d="M555 285 L660 260 L730 220 L810 230"/>
+  </g>
 
-    <!-- Fissuras que se espalham pelo piso -->
-    <g class="surface-cracks">
-      <path d="M500 350 L420 300 L385 250 L320 220 L285 165 L245 135"/>
-      <path d="M500 350 L570 295 L625 260 L680 205 L750 180 L810 125"/>
-      <path d="M500 350 L390 365 L315 345 L245 375 L170 360 L95 390"/>
-      <path d="M500 350 L610 370 L690 345 L770 365 L850 330 L940 345"/>
-      <path d="M500 350 L430 430 L390 485 L315 515 L270 580"/>
-      <path d="M500 350 L575 430 L625 490 L700 525 L760 600"/>
-    </g>
+  <!-- BRILHO DOURADO NAS ABERTURAS -->
+  <g class="fissure-core">
+    <path d="M500 -20 L475 100 L530 190 L465 285 L525 385 L470 490 L520 590 L470 730"/>
+    <path d="M480 285 L365 320 L270 275 L170 290 L70 245 L-30 255"/>
+    <path d="M520 385 L630 345 L720 365 L820 315 L920 330 L1030 285"/>
+    <path d="M470 490 L350 535 L250 510 L150 570 L50 550"/>
+    <path d="M520 590 L640 550 L740 590 L850 550 L1020 600"/>
+  </g>
 
-    <!-- Profundidade escura da cratera -->
-    <path class="crater-hole"
-      d="M500 205
-         L555 235 L575 285 L625 305
-         L610 355 L665 390 L625 455
-         L575 480 L545 550 L480 535
-         L425 565 L385 510 L340 480
-         L365 420 L325 380 L375 335
-         L390 285 L445 265 Z"/>
+  <!-- PEQUENAS FISSURAS SECUNDÁRIAS -->
+  <g class="surface-cracks">
+    <path d="M300 90 L270 45 L220 20"/>
+    <path d="M730 80 L770 45 L820 15"/>
+    <path d="M240 440 L200 470 L150 475"/>
+    <path d="M810 230 L870 205 L930 210"/>
+    <path d="M250 510 L220 550 L180 570"/>
+    <path d="M740 590 L780 630 L830 650"/>
+  </g>
+</svg>
 
-    <!-- Paredes internas verticais -->
-    <path class="crater-walls"
-      d="M500 205 L555 235 L575 285 L625 305
-         L610 355 L665 390 L625 455
-         L575 480 L545 550 L480 535
-         L425 565 L385 510 L340 480
-         L365 420 L325 380 L375 335
-         L390 285 L445 265 Z"
-      fill="url(#craterWall)"/>
-
-    <!-- Bordas quebradas e iluminadas -->
-    <path class="crater-rim"
-      d="M500 205 L555 235 L575 285 L625 305
-         L610 355 L665 390 L625 455
-         L575 480 L545 550 L480 535
-         L425 565 L385 510 L340 480
-         L365 420 L325 380 L375 335
-         L390 285 L445 265 Z"/>
-
-    <!-- Fundo escuro -->
-    <ellipse class="crater-center" cx="500" cy="390"
-             rx="105" ry="145" fill="#020202"/>
-  </svg>
 
   <div class="floor-core"></div>
     
