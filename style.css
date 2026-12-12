@@ -528,3 +528,46 @@ footer{padding:35px 7vw;background:#030303;border-top:1px solid #25221b;display:
     transform: translate(-50%, -50%) translateY(-26vh) scale(1);
   }
 }
+
+
+/* FENDAS PROFUNDAS E ILUMINADAS */
+.fissure-glow {
+  opacity: .9;
+}
+
+.main-fissure {
+  filter: drop-shadow(0 15px 18px #000);
+}
+
+.fissure-side {
+  stroke: #050403;
+  stroke-width: 12;
+  stroke-linejoin: bevel;
+  filter: drop-shadow(0 0 12px rgba(255,160,25,.65));
+}
+
+.deep-branches {
+  fill: none;
+  stroke: #080604;
+  stroke-width: 35px;
+  stroke-linecap: square;
+  stroke-linejoin: bevel;
+  filter: drop-shadow(0 8px 5px #000);
+}
+
+.fissure-core {
+  fill: none;
+  stroke: url(#goldInside);
+  stroke-width: 8px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 9px #ffad27);
+}
+
+.surface-cracks path {
+  fill: none;
+  stroke: #080604;
+  stroke-width: 12px;
+  stroke-linecap: round;
+  stroke-linejoin: bevel;
+}
