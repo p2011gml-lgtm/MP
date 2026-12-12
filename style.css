@@ -484,13 +484,14 @@ footer{padding:35px 7vw;background:#030303;border-top:1px solid #25221b;display:
 
 
 /* CRATERA ALINHADA AO PONTO DE IMPACTO */
+/* CRATERA ACOMPANHANDO O CHAO 3D */
 .crater {
   position: absolute;
   left: 50%;
-  top: 73%;
+  top: 4%;
   width: min(850px, 100vw);
   height: auto;
-  transform: translate(-50%, -50%) rotateX(58deg) scaleY(.68);
+  transform: translateX(-50%);
   transform-origin: center;
   z-index: 4;
   overflow: visible;
@@ -498,10 +499,9 @@ footer{padding:35px 7vw;background:#030303;border-top:1px solid #25221b;display:
 
 @media (max-width: 700px) {
   .crater {
-    top: 73%;
+    top: 4%;
     width: 115vw;
     height: auto;
-    transform: translate(-50%, -50%) rotateX(58deg) scaleY(.68);
   }
 }
 
