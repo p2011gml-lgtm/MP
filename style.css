@@ -328,3 +328,156 @@ footer{padding:35px 7vw;background:#030303;border-top:1px solid #25221b;display:
     height: 90vw;
   }
 }
+
+
+/* =====================================
+   MP - CRATERA 3D CINEMATOGRAFICA
+===================================== */
+
+.floor {
+  transform: rotateX(58deg) scale(1.12);
+  transform-origin: center bottom;
+  background:
+    radial-gradient(ellipse at 50% 45%,
+      #29251d 0%, #11100e 48%, #030303 100%);
+  box-shadow:
+    inset 0 25px 45px rgba(255, 220, 150, .07),
+    0 -20px 70px rgba(0, 0, 0, .9);
+}
+
+.crater {
+  position: absolute;
+  width: min(850px, 100vw);
+  height: min(650px, 90%);
+  left: 50%;
+  top: 4%;
+  transform: translateX(-50%);
+  overflow: visible;
+  opacity: 0;
+  transition: opacity .5s ease;
+  filter: drop-shadow(0 18px 18px #000);
+}
+
+.intro.hit .crater {
+  opacity: 1;
+}
+
+.surface-cracks path {
+  fill: none;
+  stroke: #120d06;
+  stroke-width: 13;
+  stroke-linecap: square;
+  stroke-linejoin: bevel;
+  filter: drop-shadow(0 0 5px #000);
+}
+
+.surface-cracks {
+  opacity: 0;
+  transition: opacity .8s ease .2s;
+}
+
+.intro.hit .surface-cracks {
+  opacity: 1;
+}
+
+.crater-hole {
+  fill: #020202;
+  stroke: #090704;
+  stroke-width: 28;
+  filter: drop-shadow(0 18px 12px #000);
+}
+
+.crater-walls {
+  stroke: #120d07;
+  stroke-width: 24;
+  stroke-linejoin: bevel;
+  filter: drop-shadow(0 0 8px rgba(255, 174, 38, .5));
+}
+
+.crater-rim {
+  fill: none;
+  stroke: url(#craterEdge);
+  stroke-width: 13;
+  stroke-linejoin: bevel;
+  filter: drop-shadow(0 0 7px #ffbd45);
+}
+
+.crater-center {
+  filter: drop-shadow(0 0 25px rgba(255, 170, 35, .25));
+}
+
+.crater-light {
+  opacity: 0;
+  transition: opacity 1.2s ease .3s;
+}
+
+.intro.hit .crater-light {
+  opacity: .9;
+}
+
+/* A cratera se abre com o impacto */
+.crater-hole,
+.crater-walls,
+.crater-rim {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.intro.hit .crater-hole {
+  animation: craterOpen .8s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+.intro.hit .crater-walls {
+  animation: craterOpen .9s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+.intro.hit .crater-rim {
+  animation: craterOpen .85s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+@keyframes craterOpen {
+  from {
+    opacity: 0;
+    transform: scale(.35);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Logo nasce pequena e cresce ao sair da cratera */
+.logo-emerge {
+  top: 55%;
+}
+
+.intro.logo-show .logo-emerge {
+  animation: logoFromCrater 2.4s cubic-bezier(.16, 1, .3, 1) forwards;
+}
+
+@keyframes logoFromCrater {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 15%) scale(.18);
+  }
+  55% {
+    opacity: 1;
+    transform: translate(-50%, -42%) scale(.72);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@media (max-width: 700px) {
+  .floor {
+    transform: rotateX(58deg) scale(1.08);
+  }
+
+  .crater {
+    width: 115vw;
+    height: 85%;
+    top: 5%;
+  }
+}
