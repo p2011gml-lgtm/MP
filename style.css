@@ -481,3 +481,50 @@ footer{padding:35px 7vw;background:#030303;border-top:1px solid #25221b;display:
     top: 5%;
   }
 }
+
+
+/* CRATERA ALINHADA AO PONTO DE IMPACTO */
+.crater {
+  position: absolute;
+  left: 50%;
+  top: 73%;
+  width: min(850px, 100vw);
+  height: auto;
+  transform: translate(-50%, -50%) rotateX(58deg) scaleY(.68);
+  transform-origin: center;
+  z-index: 4;
+  overflow: visible;
+}
+
+@media (max-width: 700px) {
+  .crater {
+    top: 73%;
+    width: 115vw;
+    height: auto;
+    transform: translate(-50%, -50%) rotateX(58deg) scaleY(.68);
+  }
+}
+
+/* LOGO SURGINDO DE DENTRO DA CRATERA */
+.logo-emerge {
+  top: 73%;
+}
+
+.intro.logo-show .logo-emerge {
+  animation: logoFromCraterAligned 2.4s cubic-bezier(.16,1,.3,1) forwards;
+}
+
+@keyframes logoFromCraterAligned {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) translateY(0) scale(.18);
+  }
+  55% {
+    opacity: 1;
+    transform: translate(-50%, -50%) translateY(-12vh) scale(.72);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) translateY(-26vh) scale(1);
+  }
+}
