@@ -1,0 +1,36 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MP | Serviços gerais de elétrica</title>
+<meta name="claude:search" content="Site da MP, serviços gerais de elétrica. Página cinematográfica em azul, cinza e branco gelo com monograma 3D, faíscas, uma linha de energia que acende ao rolar, serviços, etapas e perguntas frequentes.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c" aria-hidden="true"></canvas>
+<header style="flex-wrap:wrap;padding-left:0;padding-right:0;padding-bottom:0"><b style="margin:0 0 10px 5vw">MP</b><a class="btn" style="margin:0 5vw 10px 0" href="#catalogo">Pedir orçamento</a><a class="bar" style="width:100%" href="#contato">Comece 2027 com a elétrica em dia</a></header>
+<main>
+<section class="hero"><div class="stage"><div class="slot" style="height:200px"></div></div><h1 class="sr">MP, serviços gerais de elétrica</h1></section>
+<section><figure class="foto neon"><img src="emblema.jpg" alt="Emblema em neon de um eletricista com raio, tomada e ferramentas"></figure></section><section class="big"><h2 id="words">Cuidamos da sua energia para nada parar</h2></section>
+<section class="fly"><div class="pin">
+<div class="card"><canvas></canvas><h3>Instalação</h3><p>Circuitos planejados para o que você usa.</p></div>
+<div class="card"><canvas></canvas><h3>Manutenção</h3><p>Falhas localizadas e corrigidas.</p></div>
+<div class="card"><canvas></canvas><h3>Iluminação</h3><p>Luz certa para cada ambiente.</p></div></div></section>
+
+<section><figure class="foto"><img src="multimetro.jpg" alt="Eletricista medindo um quadro de disjuntores com multímetro"></figure></section><div class="parts"><canvas id="pc" aria-hidden="true"></canvas><section class="step"><canvas data-i="chat" aria-hidden="true"></canvas><h2>Você conta o que precisa</h2><p>Descreva o problema ou a obra. Fotos ajudam.</p></section><section class="step"><canvas data-i="panel" aria-hidden="true"></canvas><h2>Avaliamos o local</h2><p>Verificamos fiação, quadro e cargas.</p></section><section class="step"><canvas data-i="check" aria-hidden="true"></canvas><h2>Você aprova o orçamento</h2><p>O serviço só começa depois do seu sim.</p></section><section class="step"><canvas data-i="bolt" aria-hidden="true"></canvas><h2>Executamos e testamos</h2><p>Tudo conferido com você antes da entrega.</p></section><section class="step"><canvas data-i="year" aria-hidden="true"></canvas><h2>Feliz 2027</h2><p>Comece o ano com a elétrica revisada.</p></section></div><section id="catalogo" class="cat"><h2>Catálogo de serviços</h2><p>Toque em um serviço para fazer o pedido.</p>
+<figure class="foto faixa"><img src="alicate.jpg" alt="Mãos cortando fios com alicate"></figure><h3>Serviços rápidos</h3><div class="grid" id="g0"></div><figure class="foto"><img src="quadro.jpg" alt="Quadro de distribuição organizado com disjuntores"></figure><h3>Projetos e serviços maiores</h3><div class="grid" id="g1"></div></section>
+<dialog id="dlg"><form id="f" method="dialog"><h3 id="ft"></h3>
+<label id="custom">O que você precisa?<textarea name="pedido" rows="3"></textarea></label>
+<label>Seu nome<input name="nome" required autocomplete="name"></label>
+<label>Cidade e bairro<input name="local" required></label>
+<label>Rua, número ou ponto de referência<input name="ref"></label>
+<label>Tipo de imóvel<select name="tipo"><option>Casa</option><option>Apartamento</option><option>Comércio</option><option>Indústria</option><option>Zona rural</option></select></label>
+<label>Para quando?<select name="quando"><option>O quanto antes</option><option>Nesta semana</option><option>Só quero um orçamento</option></select></label>
+<label>Quantidade ou detalhes<textarea name="det" rows="2"></textarea></label>
+<a class="btn" id="send" href="#" target="_blank" rel="noopener">Enviar pelo WhatsApp</a><button type="submit" formnovalidate>Fechar</button></form></dialog>
+<section><h2>Perguntas frequentes</h2>
+<details><summary>Quanto custa o serviço?</summary><p>Depende do local e do que precisa ser feito. Conte seu caso para receber o orçamento.</p></details>
+<details><summary>O disjuntor vive caindo. O que faço?</summary><p>Não force o disjuntor nem troque por um maior. Desligue os aparelhos do circuito e peça uma avaliação.</p></details>
+<details><summary>Sinto cheiro de queimado. É urgente?</summary><p>Sim. Se for seguro, desligue o disjuntor geral e afaste-se. Havendo fogo ou fumaça, ligue 193.</p></details></section>
+
+<section class="end" id="contato"><div class="stage"><div class="logo3d" style="height:220px" aria-hidden="true"></div></div><h2>Precisa de um eletricista?</h2><p style="margin-bottom:24px">Escolha no catálogo ou descreva o seu caso.</p><a class="btn" href="#catalogo" id="final">Pedir serviço personalizado</a></section>
+</main>
+<canvas id="logo" aria-hidden="true"></canvas>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script></body></html>
